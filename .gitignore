@@ -1,0 +1,49 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Arquivos locais do harness
+.claude/settings.local.json
+.antigravity/
+.hermes/
+.copilot/
+*.local
+
+# Logs e temporários
+*.log
+.tmp/
+tmp/
+temp/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+.coverage
+coverage.xml
+htmlcov/
+
+# Bancos e dados locais de laboratório
+*.db
+*.sqlite
+*.sqlite3
+
+# Ambientes, credenciais e configuração sensível
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.code-workspace
+*.swp
