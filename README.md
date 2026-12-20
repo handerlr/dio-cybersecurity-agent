@@ -65,13 +65,17 @@ Toda análise de vulnerabilidade agora retorna sempre a mesma estrutura para fac
 ## 📸 Evidências e Prints
 
 ### 1. Análise do `agent/app.py` vulnerável (SQL Injection)
-![Análise da versão vulnerável do app.py](docs/prints/01-analise-vulneravel.png)
+![1.1-Análise da versão vulnerável do app.py - Pergunta](docs/prints/01.1-analise-vulneravel.png)
+
+![1.2-Análise da versão vulnerável do app.py - Resposta](docs/prints/01.2-analise-vulneravel.png)
 
 ### 2. Revalidação após consulta parametrizada
-![Revalidação após correção do SQL Injection](docs/prints/02-revalidacao-corrigido.png)
+![2.1-Revalidação após correção do SQL Injection - Pergunta](docs/prints/02.1-revalidacao-corrigido.png)
+
+![2.1-Revalidação após correção do SQL Injection - Resposta](docs/prints/02.2-revalidacao-corrigido.png)
 
 ### 3. Perguntas de contexto em cenário aberto (Ubuntu de laboratório)
-![Agente coletando contexto antes de sugerir comandos](docs/prints/03-perguntas-contexto.png)
+![3-Agente coletando contexto antes de sugerir comandos - pergunta e Resposta](docs/prints/03-perguntas-contexto.png)
 
 ---
 
